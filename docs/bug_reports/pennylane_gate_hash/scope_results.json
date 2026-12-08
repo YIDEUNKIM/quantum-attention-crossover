@@ -1,0 +1,219 @@
+{
+  "environment": {
+    "packages": {
+      "pennylane": "0.45.1",
+      "pennylane-lightning": "0.45.0",
+      "pennylane-lightning-gpu": "0.45.0",
+      "custatevec-cu12": "1.15.0",
+      "numpy": "2.5.4"
+    },
+    "gpu": "NVIDIA GeForce RTX 5080, 595.84",
+    "PYTHONHASHSEED": "0",
+    "numpy_print_threshold": 1000
+  },
+  "size_threshold": [
+    {
+      "wires": 3,
+      "elements": 64,
+      "matrix_difference": 0.0,
+      "hash_equal": true,
+      "gap_complex128": 0.0,
+      "gap_complex64": 3.0504261172626334e-08
+    },
+    {
+      "wires": 4,
+      "elements": 256,
+      "matrix_difference": 4.339864903723947,
+      "hash_equal": false,
+      "gap_complex128": 4.0161752058697714e-17,
+      "gap_complex64": 7.060607575133007e-08
+    },
+    {
+      "wires": 5,
+      "elements": 1024,
+      "matrix_difference": 7.503638405729596,
+      "hash_equal": true,
+      "gap_complex128": 0.6033897955740004,
+      "gap_complex64": 0.6033897685726111
+    },
+    {
+      "wires": 6,
+      "elements": 4096,
+      "matrix_difference": 10.994010079353421,
+      "hash_equal": true,
+      "gap_complex128": 0.8230956227567405,
+      "gap_complex64": 0.8230956417411132
+    },
+    {
+      "wires": 7,
+      "elements": 16384,
+      "matrix_difference": 15.744451063561646,
+      "hash_equal": true,
+      "gap_complex128": 1.0692004917349747,
+      "gap_complex64": 1.0692005004883525
+    },
+    {
+      "wires": 8,
+      "elements": 65536,
+      "matrix_difference": 22.61295289027893,
+      "hash_equal": true,
+      "gap_complex128": 1.1836335280058277,
+      "gap_complex64": 1.1836335328756915
+    }
+  ],
+  "random_matrices_do_not_collide": {
+    "hash_equal": false,
+    "gap": 4.3341060159828354e-16
+  },
+  "other_cached_operations": {
+    "DiagonalQubitUnitary, 11 wires": {
+      "hash_equal": true,
+      "gap": 1.466390721281917
+    },
+    "ControlledQubitUnitary, 5 target wires": {
+      "hash_equal": true,
+      "gap": 2.5399041315200686e-17
+    },
+    "BlockEncode, 32 x 32 block": {
+      "hash_equal": true,
+      "gap": 0.2853782843631197
+    }
+  },
+  "persistence_across_executions": {
+    "second_circuit_gap": 0.653907409518385,
+    "second_minus_first": 0.0,
+    "correct_minus_first": 0.653907409518385,
+    "fresh_device_gap": 8.652884338705512e-17
+  },
+  "adjoint_wrappers": {
+    "QubitUnitary, 1 wires": {
+      "class": "AdjointOperation",
+      "gap": 1.213054635440349
+    },
+    "QubitUnitary, 2 wires": {
+      "class": "AdjointOperation",
+      "gap": 1.3939918163506089
+    },
+    "QubitUnitary, 3 wires": {
+      "class": "AdjointOperation",
+      "gap": 1.4191916611522486
+    },
+    "DiagonalQubitUnitary": {
+      "gap": 0.0
+    },
+    "BlockEncode": {
+      "gap": 3.1031676915590914e-17
+    },
+    "one wire, one adjoint gate only, complex64": {
+      "gap": 1.0690666951780301e-08
+    },
+    "one wire, two adjoint gates, complex64": {
+      "gap": 1.7756433275369143
+    },
+    "one wire, one adjoint gate only, complex128": {
+      "gap": 0.0
+    },
+    "one wire, two adjoint gates, complex128": {
+      "gap": 1.7756433102692863
+    },
+    "adjoint then plain QubitUnitary": {
+      "gap": 0.0
+    },
+    "same matrix twice, adjoint": {
+      "gap": 2.7755575615628914e-17
+    },
+    "same matrix on two wires": {
+      "gap": 0.0
+    },
+    "qml.adjoint of a function, in a QNode": {
+      "gap": 1.7756433102692866
+    },
+    "second circuit on one device": {
+      "gap": 1.7756433102692861
+    }
+  },
+  "other_matrix_fallbacks": {
+    "qml.pow of QubitUnitary": {
+      "class": "PowOperation",
+      "gap": 0.0
+    },
+    "qml.exp of PauliX": {
+      "class": "Exp",
+      "gap": 2.881939084222627e-17
+    },
+    "qml.SpecialUnitary": {
+      "class": "SpecialUnitary",
+      "gap": 3.555125210177728e-17
+    },
+    "adjoint of qml.SpecialUnitary": {
+      "class": "AdjointOperation",
+      "gap": 1.3742689153563553e-16
+    },
+    "qml.prod of QubitUnitary and PauliZ": {
+      "class": "Prod",
+      "gap": 0.0
+    },
+    "qml.ctrl of QubitUnitary": {
+      "class": "ControlledQubitUnitary",
+      "gap": 0.0
+    },
+    "adjoint of qml.ctrl of QubitUnitary": {
+      "class": "AdjointOperation",
+      "gap": 0.0
+    }
+  },
+  "parametric_sweep": {
+    "largest_gap": 3.6215687487046926e-16,
+    "classes_above_1e-6": {},
+    "classes": 26
+  },
+  "execution_cache": {
+    "tape_hash_equal": true,
+    "default.qubit": {
+      "gap_with_cache": 0.6521948153345816,
+      "correct_minus_first": 0.6521948153345816
+    },
+    "lightning.qubit": {
+      "gap_with_cache": 0.6521948153345817,
+      "correct_minus_first": 0.6521948153345817
+    },
+    "execute one batch, cache=True": {
+      "gap": 0.6521948153345816
+    },
+    "QNode with a shared cache dict, second call": {
+      "gap": 0.6521948153345816
+    },
+    "QNode cache=True, second call": {
+      "gap": 0.0
+    },
+    "QNode with default settings, second call": {
+      "gap": 0.0
+    },
+    "QNode max_diff=2, second call": {
+      "gap": 0.0
+    }
+  },
+  "workaround": {
+    "gap_without": 0.7147268247783498,
+    "gap_with_full_printing": 8.847514894588072e-17
+  },
+  "float_rounding": {
+    "samples": 200000,
+    "colliding_pairs": 411,
+    "probability_per_pair": 2.0550102750513753e-08,
+    "expected_collisions": {
+      "100": 0.00010172300861504307,
+      "1000": 0.01026477632388162,
+      "10000": 1.027402387011935
+    },
+    "example": {
+      "angles": [
+        5.765509182877413,
+        1.525345354440147
+      ],
+      "hash_equal": false,
+      "gap_complex64": 1.705795393639609,
+      "gap_complex128": 5.551115123125783e-17
+    }
+  }
+}

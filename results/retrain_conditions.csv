@@ -1,0 +1,16 @@
+model,change,value,route,log10_t_q_measured,log10_gap_measured,log10_required_cycle_s,log2_N_star_lower
+row t=16,baseline,,C_window,2.0884,6.97483,-12.9748,38.6738
+row t=16,readout,R1,C_window,4.72644,9.61287,-15.6129,47.4372
+row t=16,readout,R2_linf,C_window,6.90306,11.7895,-17.7895,54.6678
+row t=16,readout,R2_l2,C_window,12.4619,17.3483,-23.3483,73.1339
+row t=16,access,D1_active,C_window,2.726,7.61243,-13.6124,40.7919
+row t=16,epsilon,0.1,C_window,1.63681,6.52324,-12.5232,37.1737
+row t=16,epsilon,0.001,C_window,2.34143,6.78616,-12.7862,37.1037
+row t=16,hardware,superconducting_current,C_window,2.40873,7.29516,-13.2952,39.738
+row t=16,hardware,superconducting_willow,C_window,2.96346,7.84989,-13.8085,41.5807
+row t=16,hardware,trapped_ion_helios,C_window,7.71164,12.5981,-13.2556,57.3539
+row t=16,cycle_s,1e-09,C_window,-0.9116,3.97483,-12.9748,28.7081
+row t=16,cycle_s,0.001,C_window,5.0884,9.97483,-12.9748,48.6396
+standard t=1,access,D2_select_swap,B_window,6.39305,11.2795,-17.2795,52.9736
+standard t=1,access,D2_qrom,B_window,7.863,12.7494,-18.7494,57.8566
+standard t=1,smallest over all settings,,C_window,2.34143,6.78616,-12.7862,37.1037

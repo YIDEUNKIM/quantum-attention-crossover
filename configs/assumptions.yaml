@@ -1,0 +1,231 @@
+# Single source of every assumption. Result files must record which entries they used.
+# Phase 0 decisions were confirmed by the PI on 2026-11-04, see docs/decisions.md.
+
+paper:
+  arxiv: "2402.16714v3"
+  revised: "2025-10-29"
+
+memory:                         # D-11
+  host_gpu: "NVIDIA GeForce RTX 5080, 16303 MiB, x2"
+  max_qubits: 30
+  max_statevector_gib: 14
+
+classical_baseline:             # D-16
+  N_log2: [7, 17]
+  d: [64, 128]
+  extra_d: [8, 16]              # the plan's L1 grid uses them, so Phase 5 needs a baseline there too (D-21)
+  dtypes: [bfloat16, float32]
+  backends: [FLASH_ATTENTION, CUDNN_ATTENTION, EFFICIENT_ATTENTION, MATH]
+  scenarios: [S1_full, S1_causal, S2]
+  passes: 2
+  warmup_s: 0.3
+  min_warmup_calls: 3
+  batch_s: 0.01                 # calls per sample are chosen so one sample lasts at least this long
+  repeats: 21
+  min_repeats: 5
+  max_condition_s: 30
+  extension:                    # sizes beyond the plan's 2^17, to reach the large-N regime, limited by memory for S2
+    S1_log2: [18, 19]
+    S2_log2: [18, 26]
+  plot_extrapolate_log2: 30
+  accuracy_log2: {S1: [8, 11, 14, 17, 19], S2: [8, 11, 14, 17, 20, 22]}
+  accuracy_rows: 16             # rows of Q checked against double precision, evenly spaced
+  baseline: "fastest backend at N_max"
+  extrapolation: "measured up to N_max, a_anchor_s beyond it, not a_s"
+  dtype_by_epsilon: {"1e-1": bfloat16, "1e-2": bfloat16, "1e-3": float32}
+
+emulator:                       # D-17
+  N: [16, 64, 256, 1024, 4096]
+  d: [8, 16, 64]
+  k_grid: [1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 23, 25, 27, 29, 31]
+  epsilon: [1.0e-1, 1.0e-2, 1.0e-3]
+  max_degree: 400               # search limit for the smallest degree of the direct polynomials
+  random:
+    entry_scale: [0.5, 1, 2, 4] # standard deviation of Q and K entries, softmax logits have standard deviation scale^2
+    row_norm_spread: [0, 1]     # log-normal sigma of the K and V row norms, at unit mean square
+    seeds: 3
+  gpt2:
+    model: gpt2
+    model_revision: 607a30d783dfa663caf39e06633721c8d4cfcd7e
+    dataset: cais/mmlu
+    dataset_revision: c30699e8356da336a370243923dbaf21066bb9fe
+    subjects: [high_school_world_history, professional_law, college_medicine, high_school_mathematics]
+    layers: [0, 5, 11]
+    N: [16, 64, 256, 1024]
+    heads: 12
+    d_model: 768
+    d_head: 64
+  s1_row_fractions: [0.25, 0.5, 0.75]    # rows sampled for S1, the last row is S2
+  diagonal_uses: 1              # COPY and one adjoint of U per Theorem S7 diagonal encoding, confirmed by L2 circuits (D-19)
+  window:                       # bounded polynomial, y_max assumed known, optimistic
+    cut_times_a: 2              # cutoff width times a, the value with the smallest degree / scale in a pilot
+    delta_over_epsilon: 0.1
+    max_degree: 524288
+
+l2:                             # D-03, D-18, D-19
+  N: [4, 8]
+  d: [2, 4]
+  k: [1, 3]
+  seeds: 3
+  entry_scale: 0.5              # small logits keep the amplification rounds simulable
+  match_tolerance: 1.0e-5
+  max_gates: 300000             # a larger amplified circuit is reported as not run, the amplitudes are still compared
+  devices:                      # 19 qubits at most, where the CPU is faster, so the GPU only cross-checks the first seed
+    primary: [lightning.qubit, complex64]
+    contrast: [lightning.qubit, complex128]
+    gpu_check: [lightning.gpu, complex64]
+  window: {N: 4, d: 2, entry_scale: 3, epsilon: 1.0e-3, seeds: 6}   # degrees reach 49, a larger epsilon stops near degree 5
+
+resources:                      # D-20
+  input_bits:
+    search: [2, 60]
+    stable_passes: 3            # a bit width counts only if the next widths also pass, because the error oscillates
+    random_conditions: {scale: [1], spread: [0, 1], d: [8, 16, 64]}
+    norm_sensitivity: {scale: [0.5, 2, 4], alpha0_kinds: [frobenius_direct, row]}   # the plan's input norm sensitivity in Phase 5 (D-23)
+  input_ancillas_per_matrix: "n + 2"   # Lemma S11, the data structure encoding
+  rotation_failure_budget: 0.1         # all rotation synthesis errors together, as a fraction of epsilon
+  extrapolate_log2_N: [12, 14, 16, 18, 20, 22, 24, 26, 28, 30]
+  bucket_brigade:               # Jaques and Rattew 2025, Section 5.3
+    cswap_per_node: 2
+    layers_per_address_bit: 6   # route in (2), read (1), and their uncomputation, counted from their Figure 4. O(log N) in the paper
+  readout:
+    R1_grover_iterations: "pi / epsilon, each two state uses, at additive error epsilon in the amplitude"   # Brassard et al. 2002, Theorem 12
+    R2_l2_runs: "2 * 36 d ln d / delta^2, delta = epsilon / 7"   # Kerenidis and Prakash 2018, Section 4
+    R2_linf_runs: "ln d / epsilon^2, constant taken as 1"        # Guo Theorem S14 gives O(log d / epsilon^2) only, so this is a lower bound
+    R3_runs: 1
+
+softmax_scale:                  # D-01
+  classical: "sqrt(d)"          # GPT-2 and the plan's ground truth
+  paper_quantum: "alpha_s^2 alpha_w^2"   # arXiv:2402.16714v3, Problem 1, Eq. (B.1)
+  report_both: true
+
+routes:                         # D-03, D-14
+  A1: "Theorem S8 + S5 + S2, the paper's main route"
+  A1f: "A1 simulated as two independent copies, for L2 only"
+  A2: "one copy of exp(A/alpha), then V, single row only"
+  B: "Theorem S16, QSVT on the amplitude diagonal encoding"
+  C: "per-row route, this project's construction, D1 only, unverified by circuits"
+
+data_access:                    # D-04
+  D1_passive:
+    block_encoding_alpha: "frobenius for A1, A2, B; per-row scale for C"
+    query_cost: "polylog logical depth, memory qubits and idle cost excluded"
+    status: "optimistic bound, no known realization (Jaques and Rattew 2025)"
+  D1_active:
+    block_encoding_alpha: "same as D1_passive"
+    query_cost: "bucket-brigade under the surface code, whole memory error corrected"
+    memory_bits: "N d b"
+    report: ["wall-clock time", "physical qubit-seconds"]
+    extra_comparator: "parallel classical on the same control hardware (Jaques and Rattew 2025, Section 4.3)"
+  D2_qrom:
+    block_encoding_alpha: "frobenius"
+    query_cost: "QROM and SelectSwapQROM, both from Qualtran bloqs"
+
+readout:                        # D-05, D-15
+  R1: {method: "amplitude estimation", source: "Brassard et al. 2002, paper ref [74]", query_scaling: "O(alpha/epsilon)"}
+  R2_l2: {method: "L2 tomography", source: "Kerenidis and Prakash 2018, Section 4", query_scaling: "2 * 36 d ln d / delta^2, delta = epsilon / 7", note: "the plan's R2"}
+  R2_linf: {method: "L-infinity tomography", source: "Theorem S14, paper ref [37]", query_scaling: "O(log d/epsilon^2)", valid_when: "epsilon < 1/sqrt(d)"}
+  R3: {method: "one sample per prepared state", source: "Rattew et al. 2026, Definition 1", status: "supplementary, requires a Born-rule output head, no accuracy claim"}
+
+# The plan's values are kept. The measured entries sit beside them, because the plan's are the better side (D-22).
+hardware:
+  superconducting_current: {p: 1.0e-3, cycle_s: 1.0e-6, source: "plan"}
+  superconducting_optimistic: {p: 1.0e-4, cycle_s: 1.0e-6, source: "plan"}
+  superconducting_willow: {p: "from_error_per_cycle", distance: 7, error_per_cycle: 1.43e-3, measured_lambda: 2.14, cycle_s: 1.1e-6, source: "Acharya et al., Nature 2024, arXiv:2408.13687. Rate at distance 7, neural network decoder, averaged over the X and Z bases"}
+  trapped_ion_plan: {p: 1.0e-3, cycle_s: 1.0e-3, source: "plan"}
+  trapped_ion_plan_optimistic: {p: 1.0e-4, cycle_s: 1.0e-4, source: "plan"}
+  trapped_ion_helios: {p: 7.9e-4, cycle_s: 0.22, source: "Ransford et al., arXiv:2511.05465. p is the two-qubit infidelity. The cycle is our assumption of four layers at the measured 55 ms per layer, without measurement time"}
+
+qec:                            # D-22
+  target_failure_probability: 0.01
+  rotated_surface_code_distances: [3, 5, 7, 9, 11, 13]
+  physical_error: [1.0e-3, 5.0e-4, 1.0e-4]       # the plan's grid, used for the fit
+  support_error: [2.0e-3, 3.0e-3, 5.0e-3]        # above the plan's grid, to reach high distances and the measured devices
+  bases: [x, z]
+  max_shots: 100000000
+  max_errors: 200
+  min_expected_errors: 5        # a point is simulated only if the Gidney-Fowler rate predicts at least this many errors
+  gidney_fowler: {scaler: 0.1, threshold: 0.01}
+  data_routing_overhead: 0.5    # SimpleDataBlock default in Qualtran
+  factory_grid: {l1_start: 5, l1_stop: 101, l2_stop: 201}   # reaches the floor of two-level distillation at every p here, Qualtran's default stops at 25 and 41
+  data_distance_max: 301
+  physical_table:
+    data: [gpt2, random]
+    random_d: [8, 16, 64]
+    alpha0_kinds: [frobenius_direct, paper_product, row]
+
+crossover:                      # D-23
+  log2_N: [4, 30]               # the grid of the logical table, called the realistic range. Above it N* is only a line through the last points
+  extrapolation_points: 6       # grid points of that line, 2^20 to 2^30, because the code distance and the input bits move in steps
+  fixed_sizes_log2: [10, 20, 30]
+  below_measured_N: "the classical time stays at its value at the smallest measured N, which overstates it, in quantum's favour"
+  p_L_floor: 1.0e-10            # Acharya et al. 2024, arXiv:2408.13687, repetition code at d >= 15, not a surface code measurement
+  parallel_classical:           # Jaques and Rattew 2025, Section 4.3 gives O(1) processors per logical qubit. These constants are our assumptions
+    operations_per_element: 4   # a multiply and an add, for QK^T and again for the softmax row times V, softmax itself not counted
+    best_for_classical: {processors_per_logical_qubit: 1, seconds_per_operation: 1.0e-9}
+    best_for_quantum: {processors_per_logical_qubit: 1.0e-3, seconds_per_operation: 1.0e-6}
+  focus: {data: gpt2, mode: T_classical, readout: R3, epsilon: 0.01}
+  focus_routes:
+    - [C_window, D1_passive]    # the most favourable real route, an optimistic bound (D-18)
+    - [C_window, D1_active]     # the same with the memory error corrected (D-04)
+    - [B_window, D2_select_swap]   # the most favourable route without QRAM
+  hardware_grid:
+    p: [1.0e-4, 2.0e-4, 5.0e-4, 1.0e-3, 2.0e-3, 5.0e-3]
+    cycle_s: [1.0e-9, 1.0e-8, 1.0e-7, 1.0e-6, 1.0e-5, 1.0e-4, 1.0e-3, 1.0e-2, 1.0e-1]
+
+retrain:                        # D-25
+  checkpoint_directory: "checkpoints/retrain"   # models and token caches, outside results/
+  conditions:
+    standard: [1]               # sqrt(d), the unconstrained reference
+    uniform: [0]                # no attention, the mean of V
+    paper_product: [1]          # the paper's alpha_0 as written
+    frobenius: [1, 16, 256, 4096]   # t = 1 is alpha_0 in its direct form
+    row: [1, 4, 16, 64, 256]    # a scaled cosine, the natural scale of route C
+  seeds: [0, 1, 2]
+  slots_per_gpu: 4
+  tolerance:                    # fixed before the results were read. A model within this of standard counts as keeping its accuracy
+    promoter_accuracy: 0.014    # the paper's own 89.1 against 87.7, which it calls no large effect
+    stories_cross_entropy: 0.05 # nats, a perplexity about 5% higher
+  costs:
+    sequences: {promoter: 4, stories: 6}
+    layers: {promoter: [0], stories: [0, 3]}
+    N: {promoter: [8, 16, 32, 64], stories: [16, 64, 256]}   # register sizes. A promoter of 35 to 64 tokens counts as 64
+    bits_instances: 6
+    hardware: [superconducting_current, superconducting_optimistic, superconducting_willow, trapped_ion_helios]
+  promoter:                     # the paper's Table II task, single layer, as in the authors' train_genomic_bench.py
+    dataset: katarinagresova/Genomic_Benchmarks_human_nontata_promoters
+    revision: e0003669df0a180c8570ebe091ed91f20fa080ec
+    train_file: data/train-00000-of-00001-aeb55728756a44ae.parquet
+    test_file: data/test-00000-of-00001-d7614d9116c62f44.parquet
+    tokens_from: zhihan1996/DNABERT-2-117M      # tokenizer.json and the word embedding tensor only, read as data
+    tokens_revision: 7bce263b15377fc15361f52cfab88f8b586abda0
+    embedding_key: "bert.embeddings.word_embeddings.weight"
+    heads: 12
+    d_ff: 3072
+    max_len: 256
+    batch: 32
+    lr: 8.0e-4
+    epochs: 30                  # the authors use 100
+  stories:                      # next-token prediction, where the weights must single out earlier tokens
+    dataset: roneneldan/TinyStories
+    revision: f54c09fd23315a6f9c86f9dc80f725de7d8f9c64
+    train_file: data/train-00000-of-00004-2d5a1467fff1081b.parquet
+    valid_file: data/validation-00000-of-00001-869c898b519ad725.parquet
+    test_file: data/train-00003-of-00004-d243063613e5a057.parquet   # a shard kept out of training
+    tokens_from: gpt2
+    tokens_revision: 607a30d783dfa663caf39e06633721c8d4cfcd7e
+    vocabulary: 4096            # the most frequent GPT-2 tokens of the training shard, the rest as one token
+    d_model: 256
+    heads: 4                    # d_head = 64, the d of the cost tables
+    layers: 4
+    d_ff: 1024
+    N: 256
+    batch: 32
+    lr: 1.0e-3
+    weight_decay: 0.01
+    steps: 20000
+    eval_every: 3000
+    eval_batches: 40
+    eval_seed: 20261104
+
+seed: 20261104

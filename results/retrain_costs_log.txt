@@ -1,0 +1,155 @@
+models 66
+instances 11088 bit instances 1386
+data      mode              route     access        
+promoter  frobenius_t1      A2        D1_active        30.4
+                                      D1_passive         28
+                                      D2_qrom          33.9
+                                      D2_select_swap   29.7
+                            B         D1_active        32.2
+                                      D1_passive         30
+                                      D2_qrom          35.8
+                                      D2_select_swap   31.9
+          frobenius_t16     A2        D1_active        31.9
+                                      D1_passive       28.9
+                                      D2_qrom          35.3
+                                      D2_select_swap   31.1
+                            B         D1_active        34.7
+                                      D1_passive       32.3
+                                      D2_qrom          38.2
+                                      D2_select_swap   34.2
+                            B_window  D1_active        36.7
+                                      D1_passive       34.1
+                                      D2_qrom          40.3
+                                      D2_select_swap   36.2
+          frobenius_t256    A2        D1_active          35
+                                      D1_passive       32.5
+                                      D2_qrom          38.6
+                                      D2_select_swap   34.5
+                            B         D1_active         410
+                                      D1_passive        409
+                                      D2_qrom           413
+                                      D2_select_swap    410
+                            B_window  D1_active        42.6
+                                      D1_passive       40.3
+                                      D2_qrom          46.2
+                                      D2_select_swap   42.1
+          frobenius_t4096   A2        D1_active        79.1
+                                      D1_passive       77.1
+                                      D2_qrom          82.7
+                                      D2_select_swap   78.7
+                            B_window  D1_active        48.1
+                                      D1_passive       45.9
+                                      D2_qrom          51.7
+                                      D2_select_swap   47.8
+          paper_product_t1  A2        D1_active          33
+                                      D1_passive       30.3
+                                      D2_qrom          39.9
+                                      D2_select_swap   33.7
+                            B         D1_active        34.4
+                                      D1_passive       31.8
+                                      D2_qrom          41.3
+                                      D2_select_swap   35.1
+          row_t1            C         D1_active        32.7
+                                      D1_passive       30.7
+                            C_window  D1_active        32.7
+                                      D1_passive       30.7
+          row_t16           C         D1_active        42.6
+                                      D1_passive       40.5
+                            C_window  D1_active        37.9
+                                      D1_passive       35.4
+          row_t256          C         D1_active         111
+                                      D1_passive        110
+                            C_window  D1_active          39
+                                      D1_passive       37.1
+          row_t4            C         D1_active        33.6
+                                      D1_passive       31.5
+                            C_window  D1_active        33.9
+                                      D1_passive       31.8
+          row_t64           C         D1_active        60.9
+                                      D1_passive       59.2
+                            C_window  D1_active        38.7
+                                      D1_passive       36.7
+          standard_t1       B_window  D1_active        37.1
+                                      D1_passive       34.5
+                                      D2_qrom          40.8
+                                      D2_select_swap   36.6
+                            C         D1_active        33.3
+                                      D1_passive       31.2
+                            C_window  D1_active        33.3
+                                      D1_passive       31.2
+stories   frobenius_t1      A2        D1_active        30.4
+                                      D1_passive       28.1
+                                      D2_qrom          35.6
+                                      D2_select_swap   30.7
+                            B         D1_active        31.6
+                                      D1_passive       29.5
+                                      D2_qrom          36.7
+                                      D2_select_swap   31.8
+          frobenius_t16     A2        D1_active        32.8
+                                      D1_passive       30.1
+                                      D2_qrom            38
+                                      D2_select_swap   32.6
+                            B         D1_active        58.8
+                                      D1_passive       56.7
+                                      D2_qrom          63.8
+                                      D2_select_swap     59
+                            B_window  D1_active        40.5
+                                      D1_passive       38.2
+                                      D2_qrom          45.7
+                                      D2_select_swap   40.6
+          frobenius_t256    A2        D1_active        62.2
+                                      D1_passive       59.8
+                                      D2_qrom          67.5
+                                      D2_select_swap   62.4
+                            B         D1_active         408
+                                      D1_passive        407
+                                      D2_qrom           413
+                                      D2_select_swap    408
+                            B_window  D1_active        46.5
+                                      D1_passive       44.2
+                                      D2_qrom          51.5
+                                      D2_select_swap   46.6
+          frobenius_t4096   A2        D1_active         139
+                                      D1_passive        137
+                                      D2_qrom           144
+                                      D2_select_swap    139
+                            B_window  D1_active        51.3
+                                      D1_passive       49.3
+                                      D2_qrom          56.5
+                                      D2_select_swap   51.6
+          paper_product_t1  A2        D1_active        35.9
+                                      D1_passive       33.3
+                                      D2_qrom          43.7
+                                      D2_select_swap   36.8
+                            B         D1_active          37
+                                      D1_passive       34.5
+                                      D2_qrom          44.8
+                                      D2_select_swap   38.2
+          row_t1            C         D1_active        34.6
+                                      D1_passive       32.3
+                            C_window  D1_active        34.6
+                                      D1_passive       32.3
+          row_t16           C         D1_active        40.9
+                                      D1_passive       38.7
+                            C_window  D1_active        39.3
+                                      D1_passive       37.1
+          row_t256          C         D1_active         225
+                                      D1_passive        224
+                            C_window  D1_active        43.9
+                                      D1_passive       41.6
+          row_t4            C         D1_active        35.8
+                                      D1_passive       33.8
+                            C_window  D1_active        35.9
+                                      D1_passive       33.6
+          row_t64           C         D1_active        78.6
+                                      D1_passive         77
+                            C_window  D1_active        41.4
+                                      D1_passive       39.2
+          standard_t1       B_window  D1_active          51
+                                      D1_passive         49
+                                      D2_qrom          56.2
+                                      D2_select_swap   51.3
+                            C         D1_active        42.7
+                                      D1_passive       40.8
+                            C_window  D1_active        39.6
+                                      D1_passive       37.5

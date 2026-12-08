@@ -1,0 +1,139 @@
+physical rows 513792
+category counts by mode and hardware, GPU comparator
+category                                 beyond_range  diverging  no_code_distance  too_few_sizes  within_range
+mode        hardware                                                                                           
+T_classical superconducting_current               340       1899               641           1344             0
+            superconducting_optimistic            339       2443                98           1344             0
+            superconducting_willow                331        656              1893           1344             0
+            trapped_ion_helios                    339       1973               568           1344             0
+            trapped_ion_plan                      340       1899               641           1344             0
+            trapped_ion_plan_optimistic           339       2443                98           1344             0
+T_paper     superconducting_current              1092       1979                 0              0             1
+            superconducting_optimistic           1096       1975                 0              0             1
+            superconducting_willow               1092       1946                34              0             0
+            trapped_ion_helios                   1095       1977                 0              0             0
+            trapped_ion_plan                     1093       1979                 0              0             0
+            trapped_ion_plan_optimistic          1097       1975                 0              0             0
+T_classical wins inside the grid, by route, access, readout, scenario
+Series([], )
+smallest gap in log10 at each fixed size, T_classical, real input scales
+        log10_gap_N10  log10_gap_N20  log10_gap_N30
+data                                               
+gpt2             7.39           8.37           7.61
+random           5.92           7.08           6.08
+lower bound on log2 N*, T_classical, real input scales
+                                      count  min  50%  max
+data   hardware                                           
+gpt2   superconducting_current          576 41.3  177  337
+       superconducting_optimistic       576 40.3  176  336
+       superconducting_willow           222 43.2   76  156
+       trapped_ion_helios               576 58.9  195  355
+       trapped_ion_plan                 576 51.3  187  347
+       trapped_ion_plan_optimistic      576 46.9  183  343
+random superconducting_current     3.46e+03 39.7  158  464
+       superconducting_optimistic  3.46e+03 38.6  157  463
+       superconducting_willow      1.65e+03 41.6 84.6  159
+       trapped_ion_helios          3.46e+03 57.3  176  482
+       trapped_ion_plan            3.46e+03 49.6  168  474
+       trapped_ion_plan_optimistic 3.46e+03 45.3  164  470
+the smallest lower bounds
+  data  d  spread    route     access  epsilon scenario readout                   hardware     category  log2_N_star_lower  log2_N_star
+random  8       0        C D1_passive    0.001       S2      R3 superconducting_optimistic beyond_range               38.6         75.2
+random  8       0 C_window D1_passive      0.1       S2      R3 superconducting_optimistic beyond_range               39.2          105
+random  8       0 C_window D1_passive    0.001       S2      R3 superconducting_optimistic beyond_range               39.4         84.9
+random  8       0        C D1_passive    0.001       S2      R3    superconducting_current beyond_range               39.7         76.3
+random  8       0        C D1_passive      0.1       S2      R3 superconducting_optimistic beyond_range               39.9         90.4
+random  8       0 C_window D1_passive      0.1       S2      R3    superconducting_current beyond_range               40.1          106
+  gpt2 64      -1 C_window D1_passive      0.1       S2      R3 superconducting_optimistic beyond_range               40.3          132
+random  8       0 C_window D1_passive    0.001       S2      R3    superconducting_current beyond_range               40.5           87
+wins inside the grid, any mode and comparator
+data  d  scale  spread    mode      alpha0_kind route  epsilon scenario     access  ... log10_qubit_seconds_N20 log10_required_cycle_s_N20  log10_gap_N30  status_N30 quantum_source_N30 classical_source_N30  log10_t_q_N30  log10_qubits_N30 log10_qubit_seconds_N30 log10_required_cycle_s_N30
+gpt2 64     -1      -1 T_paper frobenius_direct    A2    0.001       S2 D1_passive  ...                    4.04                      -8.14         -0.471          ok       extrapolated         extrapolated         -0.268               4.8                    4.53                      -5.53
+gpt2 64     -1      -1 T_paper frobenius_direct    A2    0.001       S2 D1_passive  ...                    4.96                      -8.41         -0.146          ok       extrapolated         extrapolated         0.0567              5.45                     5.5                      -5.85
+   route         access      alpha0_kind         category  log2_N_star_lower  log2_N_star  log10_gap_N10  log10_gap_N20  log10_gap_N30  log10_required_cycle_s_N10  log10_required_cycle_s_N20  log10_required_cycle_s_N30  log2_N_max_within_p_L_floor
+C_window     D1_passive              row     beyond_range                 43          140           8.21           9.14           8.36                       -14.2                       -15.1                       -14.4                          NaN
+C_window      D1_active              row     beyond_range               45.2          162           8.88           9.91           9.19                       -14.9                       -15.9                       -15.2                          NaN
+       C     D1_passive              row        diverging               51.5          NaN           10.8           13.2           13.9                       -16.8                       -19.2                       -19.9                          NaN
+       C      D1_active              row        diverging               53.6          NaN           11.4           13.9           14.7                       -17.4                       -19.9                       -20.7                          NaN
+B_window     D1_passive frobenius_direct        diverging               57.3          NaN           12.5           17.7           21.1                       -18.5                       -23.7                       -27.1                          NaN
+B_window      D1_active frobenius_direct        diverging               59.5          NaN           13.2           18.4           21.9                       -19.2                       -24.4                       -27.9                          NaN
+B_window D2_select_swap frobenius_direct        diverging               60.3          NaN           13.4           19.9           24.6                       -19.4                       -25.9                       -30.6                          NaN
+B_window        D2_qrom frobenius_direct        diverging               66.3          NaN           15.2           23.1           29.3                       -21.2                       -29.1                       -35.3                          NaN
+      A1     D1_passive frobenius_direct        diverging                143          NaN           38.3           75.5            112                       -44.3                       -81.5                        -118                          NaN
+      A1      D1_active frobenius_direct        diverging                145          NaN           38.9           76.1            113                       -44.9                       -82.1                        -119                          NaN
+      A1 D2_select_swap frobenius_direct        diverging                146          NaN           39.2           77.6            116                       -45.2                       -83.6                        -122                          NaN
+      A1        D2_qrom frobenius_direct        diverging                152          NaN             41           80.8            121                         -47                       -86.8                        -127                          NaN
+      A2        D2_qrom frobenius_direct no_code_distance                271          NaN           76.7            inf            inf                       -82.7                        -inf                        -inf                          NaN
+      A2 D2_select_swap frobenius_direct no_code_distance                265          NaN             75            inf            inf                         -81                        -inf                        -inf                          NaN
+      A2     D1_passive frobenius_direct no_code_distance                262          NaN           74.2            inf            inf                       -80.2                        -inf                        -inf                          NaN
+      A2      D1_active frobenius_direct no_code_distance                264          NaN           74.7            inf            inf                       -80.7                        -inf                        -inf                          NaN
+       B      D1_active frobenius_direct    too_few_sizes                283          NaN            NaN            NaN            NaN                         NaN                         NaN                         NaN                          NaN
+       B     D1_passive frobenius_direct    too_few_sizes                282          NaN            NaN            NaN            NaN                         NaN                         NaN                         NaN                          NaN
+       B D2_select_swap frobenius_direct    too_few_sizes                283          NaN            NaN            NaN            NaN                         NaN                         NaN                         NaN                          NaN
+       B        D2_qrom frobenius_direct    too_few_sizes                285          NaN            NaN            NaN            NaN                         NaN                         NaN                         NaN                          NaN
+   B_s16      D1_active frobenius_direct    too_few_sizes                172          NaN            NaN            NaN            NaN                         NaN                         NaN                         NaN                          NaN
+   B_s16     D1_passive frobenius_direct    too_few_sizes                171          NaN            NaN            NaN            NaN                         NaN                         NaN                         NaN                          NaN
+   B_s16 D2_select_swap frobenius_direct    too_few_sizes                172          NaN            NaN            NaN            NaN                         NaN                         NaN                         NaN                          NaN
+   B_s16        D2_qrom frobenius_direct    too_few_sizes                174          NaN            NaN            NaN            NaN                         NaN                         NaN                         NaN                          NaN
+T_paper against gpu
+route scenario     category  log2_N_star  log10_gap_N10  log10_gap_N20  log10_gap_N30
+   A2       S1 beyond_range         43.6           6.99           5.82           3.35
+    B       S1 beyond_range         46.6           7.46           6.63           4.14
+   A1       S1 beyond_range          115           8.63           9.01           8.07
+B_s16       S1 beyond_range          121           8.97           9.77            8.8
+   A2       S2 beyond_range         32.3           4.27           3.06          0.552
+    B       S2 beyond_range         35.1           4.66           3.85           1.28
+   A1       S2 beyond_range         86.6           6.05           6.44           5.47
+B_s16       S2 beyond_range         91.6           6.33           7.15           6.15
+T_paper against moving_average
+route scenario  category  log2_N_star  log10_gap_N10  log10_gap_N20  log10_gap_N30
+   A2       S1 diverging          NaN           6.99           6.35           6.89
+    B       S1 diverging          NaN           7.46           7.16           7.68
+   A1       S1 diverging          NaN           8.63           9.54           11.6
+B_s16       S1 diverging          NaN           8.97           10.3           12.3
+   A2       S2 diverging          NaN           5.19           5.28           5.77
+    B       S2 diverging          NaN           5.58           6.07            6.5
+   A1       S2 diverging          NaN           6.97           8.66           10.7
+B_s16       S2 diverging          NaN           7.25           9.37           11.4
+rows that fit the p_L floor at some N, by mode and route
+                                           size  min  max
+mode    route hardware                                   
+T_paper A1    superconducting_optimistic      2    4    4
+              trapped_ion_helios              1    4    4
+              trapped_ion_plan_optimistic     2    4    4
+        A2    superconducting_current         5    4   20
+              superconducting_optimistic      6    4   24
+              superconducting_willow          3    4   12
+              trapped_ion_helios              6    4   20
+              trapped_ion_plan                5    4   20
+              trapped_ion_plan_optimistic     6    4   24
+        B     superconducting_current         3    4    8
+              superconducting_optimistic      5    4   12
+              superconducting_willow          1    4    4
+              trapped_ion_helios              3    4    8
+              trapped_ion_plan                3    4    8
+              trapped_ion_plan_optimistic     5    4   12
+D1_active against parallel classical
+scenario                  comparator  category  log2_N_star  log10_gap_N10  log10_gap_N20  log10_gap_N30
+      S2 parallel_best_for_classical diverging          NaN           11.7           13.9             16
+      S2   parallel_best_for_quantum diverging          NaN           8.36           10.6           12.9
+      S1 parallel_best_for_classical diverging          NaN           14.4             17           19.3
+      S1   parallel_best_for_quantum diverging          NaN           8.56             11           13.3
+ log2_N       source  log10_oracle_uses  log10_Nd  log10_depth_per_use  log10_s_per_use  log10_gpu_s_per_element
+      4     measured               4.02      3.01                 2.63            -2.04                    -11.4
+      6     measured               4.39      3.61                 2.68            -1.96                    -11.4
+      8     measured               4.71      4.21                  2.7            -1.94                    -11.4
+     10     measured               5.24      4.82                 2.74            -1.86                    -11.4
+     12 extrapolated               5.59      5.42                 2.78            -1.82                    -11.4
+     14 extrapolated               6.04      6.02                 2.81            -1.76                    -11.4
+     16 extrapolated               6.41      6.62                 2.83            -1.73                    -11.4
+     18 extrapolated               6.85      7.22                 2.86            -1.71                    -11.4
+     20 extrapolated               7.27      7.83                 2.88            -1.66                    -11.4
+     22 extrapolated               7.64      8.43                 2.91             -1.6                    -11.4
+     24 extrapolated               8.06      9.03                 2.93            -1.58                    -11.4
+     26 extrapolated               8.52      9.63                 2.95            -1.56                    -11.4
+     28 extrapolated               8.93      10.2                 2.97            -1.51                    -11.4
+     30 extrapolated               9.33      10.8                 2.98             -1.5                    -11.4
+hardware categories {('B_window', 'D2_select_swap', 'diverging'): 54, ('C_window', 'D1_active', 'beyond_range'): 54, ('C_window', 'D1_passive', 'beyond_range'): 54}
+norm categories {('B_window', 'D2_select_swap', 'diverging'): 7, ('B_window', 'D2_select_swap', 'too_few_sizes'): 2, ('C_window', 'D1_active', 'beyond_range'): 7, ('C_window', 'D1_active', 'diverging'): 2, ('C_window', 'D1_passive', 'beyond_range'): 7, ('C_window', 'D1_passive', 'diverging'): 2}
+epsilon_d categories {('B_window', 'D2_select_swap', 'diverging'): 9, ('C_window', 'D1_active', 'beyond_range'): 9, ('C_window', 'D1_passive', 'beyond_range'): 9}

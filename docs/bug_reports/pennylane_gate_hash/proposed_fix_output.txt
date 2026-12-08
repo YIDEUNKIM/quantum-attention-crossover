@@ -1,0 +1,4 @@
+two different one-qubit gates, complex128    distance 2.78e-17
+U and U^T, five qubits, complex128           distance 1.23e-16
+U and U^T, five qubits, complex64            distance 1.02e-07
+two different one-qubit gates, complex64     distance 8.75e-09

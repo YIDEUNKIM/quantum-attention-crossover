@@ -1,0 +1,263 @@
+1 198 A1f 4 2 1 T_classical 0 5.57e-07 run True
+2 198 A2 4 2 1 T_classical 0 7.15e-07 run True
+3 198 A2 4 2 1 T_classical 2 1.19e-06 run True
+4 198 A1f 4 2 1 T_classical 1 4.77e-07 run True
+5 198 B 4 2 1 T_classical 0 6.08e-06 run True
+6 198 A2 4 2 1 T_paper 2 3.58e-07 run True
+7 198 B 4 2 1 T_paper 0 4.05e-06 run True
+8 198 A2 4 2 1 T_classical 1 2.38e-06 run True
+9 198 A1f 4 2 1 T_classical 2 1.83e-07 run True
+10 198 A1f 4 2 1 T_paper 0 1.33e-07 run True
+11 198 A2 4 2 1 T_paper 0 4.77e-07 run True
+12 198 B 4 2 1 T_classical 1 6.32e-06 run True
+13 198 A1f 4 2 1 T_paper 1 7.15e-07 run True
+14 198 A2 4 2 1 T_paper 1 2.15e-06 run True
+15 198 A1f 4 2 1 T_paper 2 4.11e-07 run True
+16 198 A1f 4 2 3 T_classical 0 3.58e-07 run True
+17 198 C 4 2 1 T_classical 0 1.12e-05 run True
+18 198 B 4 2 1 T_paper 1 6.44e-06 run True
+19 198 A1f 4 4 1 T_classical 0 1.19e-07 run True
+20 198 C 4 2 1 T_classical 1 1.35e-05 run True
+21 198 A2 4 4 1 T_classical 0 2.15e-06 run True
+22 198 A1f 4 2 3 T_paper 0 7.21e-08 run True
+23 198 B 4 2 3 T_paper 0 3.70e-06 run True
+24 198 B 4 2 1 T_classical 2 2.04e-05 run True
+25 198 A1f 4 4 1 T_classical 1 7.15e-07 run True
+26 198 A1f 4 2 3 T_paper 1 6.55e-07 run True
+27 198 A1f 4 2 3 T_paper 2 5.77e-07 run True
+28 198 A2 4 4 1 T_classical 1 9.54e-07 run True
+29 198 A1f 4 4 1 T_classical 2 2.04e-07 run True
+30 198 A2 4 4 1 T_classical 2 1.43e-06 run True
+31 198 B 4 2 3 T_paper 1 6.68e-06 run True
+32 198 B 4 4 1 T_classical 0 7.87e-06 run True
+33 198 B 4 2 3 T_classical 1 5.13e-06 run True
+34 198 A1f 4 4 1 T_paper 0 2.38e-07 run True
+35 198 C 4 2 3 T_classical 0 4.65e-06 run True
+36 198 B 4 2 1 T_paper 2 1.07e-05 run True
+37 198 A1f 4 2 3 T_classical 2 8.53e-07 run True
+38 198 A2 4 4 1 T_paper 0 7.15e-07 run True
+39 198 A1f 4 2 3 T_classical 1 3.03e-07 run True
+40 198 C 4 2 1 T_classical 2 2.38e-05 run True
+41 198 A1f 4 4 1 T_paper 1 3.43e-07 run True
+42 198 A2 4 4 1 T_paper 1 1.19e-06 run True
+43 198 A1f 4 4 1 T_paper 2 2.50e-07 run True
+44 198 A2 4 4 1 T_paper 2 3.58e-07 run True
+45 198 B 4 4 1 T_paper 0 4.29e-06 run True
+46 198 A1 4 2 1 T_classical 0 4.29e-06 run True
+47 198 C 4 4 1 T_classical 0 1.39e-05 run True
+48 198 C 4 2 3 T_classical 1 1.67e-05 run True
+49 198 B 4 4 1 T_paper 1 1.13e-05 run True
+50 198 B 4 4 1 T_classical 1 1.22e-05 run True
+51 198 B 4 4 1 T_paper 2 1.32e-05 run True
+52 198 B 4 4 1 T_classical 2 1.78e-05 run True
+53 198 A1f 4 4 3 T_classical 0 1.45e-07 run True
+54 198 A1 4 2 1 T_paper 0 1.67e-06 run True
+55 198 C 4 4 1 T_classical 1 1.74e-05 run True
+56 198 B 4 2 3 T_paper 2 1.67e-05 run True
+57 198 C 4 4 1 T_classical 2 1.55e-05 run True
+58 198 A1f 4 4 3 T_classical 1 2.15e-06 run True
+59 198 C 4 2 3 T_classical 2 2.41e-05 run True
+60 198 A1 4 2 1 T_classical 1 3.58e-06 run True
+61 198 A1 4 2 1 T_paper 1 1.43e-06 run True
+62 198 A1 4 4 1 T_classical 0 9.54e-07 run True
+63 198 A1 4 4 1 T_paper 0 2.86e-06 run True
+64 198 A1f 4 4 3 T_paper 0 5.96e-07 run True
+65 198 B 4 4 3 T_paper 0 5.60e-06 run True
+66 198 A1f 4 4 3 T_classical 2 4.23e-07 run True
+67 198 A1f 8 2 1 T_classical 0 1.31e-06 run True
+68 198 A1f 4 4 3 T_paper 1 7.27e-07 run True
+69 198 A2 8 2 1 T_classical 0 4.77e-07 run True
+70 198 A1f 4 4 3 T_paper 2 7.15e-07 run True
+71 198 A1 4 2 1 T_paper 2 4.65e-06 run True
+72 198 A1f 8 2 1 T_classical 1 7.15e-07 run True
+73 198 B 4 2 3 T_classical 0 2.24e-05 run True
+74 198 A2 8 2 1 T_classical 1 2.50e-06 run True
+75 198 B 4 4 3 T_paper 1 8.46e-06 run True
+76 198 C 4 4 3 T_classical 0 1.07e-05 run True
+77 198 A1f 8 2 1 T_classical 2 1.43e-06 run True
+78 198 B 8 2 1 T_classical 0 9.06e-06 run True
+79 198 A1 4 4 1 T_classical 2 3.70e-06 run True
+80 198 A2 8 2 1 T_classical 2 3.10e-06 run True
+81 198 C 8 2 1 T_classical 0 1.14e-05 run True
+82 198 A1 4 2 1 T_classical 2 3.81e-06 run True
+83 198 A1f 8 2 1 T_paper 0 6.99e-08 run True
+84 198 A2 8 2 1 T_paper 0 2.38e-07 run True
+85 198 A1 4 4 1 T_paper 2 3.46e-06 run True
+86 198 A1f 8 2 1 T_paper 1 3.60e-07 run True
+87 198 A2 8 2 1 T_paper 1 1.43e-06 run True
+88 198 B 4 2 3 T_classical 2 4.04e-05 run True
+89 198 A1f 8 2 1 T_paper 2 5.96e-07 run True
+90 198 B 8 2 1 T_paper 0 4.65e-06 run True
+91 198 A2 8 2 1 T_paper 2 1.79e-06 run True
+92 198 C 4 4 3 T_classical 1 2.24e-05 run True
+93 198 B 4 4 3 T_paper 2 1.75e-05 run True
+94 198 A1 4 4 1 T_classical 1 3.34e-06 run True
+95 198 B 8 2 1 T_paper 1 6.44e-06 run True
+96 198 C 8 2 1 T_classical 1 2.54e-05 run True
+97 198 C 4 4 3 T_classical 2 1.32e-05 run True
+98 198 A1 4 4 1 T_paper 1 6.91e-06 run True
+99 198 B 8 2 1 T_classical 1 1.23e-05 run True
+100 198 B 4 4 3 T_classical 1 1.72e-05 run True
+101 198 C 8 2 1 T_classical 2 5.25e-05 run True
+102 198 B 8 2 1 T_paper 2 1.90e-05 run True
+103 198 C 8 2 3 T_classical 0 1.48e-05 run True
+104 198 A2 4 2 3 T_paper 0 1.19e-06 run True
+105 198 B 8 2 1 T_classical 2 2.01e-05 run True
+106 198 C 8 2 3 T_classical 1 2.83e-05 run True
+107 198 B 8 2 3 T_paper 0 6.79e-06 run True
+108 198 A2 4 4 3 T_paper 0 7.15e-07 run True
+109 198 B 4 4 3 T_classical 2 9.42e-05 run True
+110 198 C 8 2 3 T_classical 2 3.76e-05 run True
+111 198 A2 4 2 3 T_classical 1 7.15e-07 run True
+112 198 A2 4 2 3 T_paper 1 1.24e-07 run True
+113 198 B 8 2 3 T_paper 1 9.06e-06 run True
+114 198 A1f 8 4 1 T_classical 0 7.15e-07 run True
+115 198 A2 8 4 1 T_classical 0 4.05e-06 run True
+116 198 A1f 8 2 3 T_classical 0 2.38e-07 run True
+117 198 A2 4 4 3 T_paper 2 1.19e-06 run True
+118 198 A1f 8 2 3 T_classical 1 2.38e-07 run True
+119 198 A1f 8 4 1 T_classical 1 9.54e-07 run True
+120 198 A2 8 4 1 T_classical 1 4.17e-06 run True
+121 198 B 4 4 3 T_classical 0 6.52e-05 run True
+122 198 A1f 8 2 3 T_classical 2 1.22e-06 run True
+123 198 A2 4 2 3 T_paper 2 1.55e-06 run True
+124 198 A1f 8 4 1 T_classical 2 1.07e-06 run True
+125 198 A2 8 4 1 T_classical 2 3.70e-06 run True
+126 198 A1f 8 2 3 T_paper 0 2.38e-07 run True
+127 198 A2 4 2 3 T_classical 0 3.10e-06 run True
+128 198 B 8 2 3 T_classical 1 3.78e-05 run True
+129 198 A1f 8 4 1 T_paper 0 7.15e-07 run True
+130 198 A2 8 4 1 T_paper 0 1.36e-07 run True
+131 198 B 8 4 1 T_classical 1 1.75e-05 run True
+132 198 C 8 4 1 T_classical 2 9.89e-06 run True
+133 198 A1f 8 4 1 T_paper 1 3.58e-07 run True
+134 198 A2 8 4 1 T_paper 1 1.07e-06 run True
+135 198 B 8 2 3 T_paper 2 2.01e-05 run True
+136 198 C 8 4 1 T_classical 1 1.22e-05 run True
+137 198 A1f 8 4 1 T_paper 2 3.43e-07 run True
+138 198 B 8 4 1 T_paper 0 1.06e-05 run True
+139 198 A2 8 4 1 T_paper 2 1.43e-06 run True
+140 198 B 8 4 1 T_paper 1 7.99e-06 run True
+141 198 B 8 4 1 T_paper 2 9.54e-06 run True
+142 198 A2 4 4 3 T_paper 1 1.43e-06 run True
+143 198 A1f 8 2 3 T_paper 1 7.15e-07 run True
+144 198 B 8 4 1 T_classical 2 1.69e-05 run True
+145 198 B 8 4 1 T_classical 0 3.58e-05 run True
+146 198 A1f 8 2 3 T_paper 2 4.76e-07 run True
+147 198 A1 8 2 1 T_classical 0 8.11e-06 run True
+148 198 C 8 4 1 T_classical 0 3.73e-05 run True
+149 198 A2 4 2 3 T_classical 2 1.91e-06 run True
+150 198 C 8 4 3 T_classical 1 9.42e-06 run True
+151 198 A2 4 4 3 T_classical 1 8.11e-06 run True
+152 198 A1 8 2 1 T_paper 0 1.19e-06 run True
+153 198 A2 4 4 3 T_classical 0 4.53e-06 run True
+154 198 B 8 2 3 T_classical 0 9.41e-05 run True
+155 198 C 8 4 3 T_classical 2 1.82e-05 run True
+156 198 A1 8 2 1 T_paper 1 4.17e-06 run True
+157 198 A1f 8 4 3 T_classical 1 4.77e-07 run True
+158 198 B 8 4 3 T_paper 0 1.37e-05 run True
+159 198 A1f 8 4 3 T_paper 0 9.54e-07 run True
+160 198 B 8 4 3 T_paper 1 6.79e-06 run True
+161 198 A2 4 4 3 T_classical 2 3.58e-06 run True
+162 198 C 8 4 3 T_classical 0 6.00e-05 run True
+163 198 B 8 4 3 T_paper 2 8.11e-06 run True
+164 198 A1f 8 4 3 T_classical 0 1.67e-06 run True
+165 198 A1f 8 4 3 T_paper 1 2.84e-07 run True
+166 198 A1 8 4 1 T_classical 2 1.19e-06 run True
+167 198 A1 8 2 1 T_classical 1 7.15e-06 run True
+168 198 A1f 8 4 3 T_classical 2 9.54e-07 run True
+169 198 C_window 4 2 11 T_classical 5 7.39e-06 run True
+170 198 C_window 4 2 7 T_classical 4 5.01e-06 run True
+171 198 A1 8 4 1 T_paper 2 1.55e-06 run True
+172 198 A1 8 4 1 T_paper 1 3.58e-06 run True
+173 198 A1f 8 4 3 T_paper 2 3.58e-07 run True
+174 198 C_window 4 2 11 T_classical 1 3.05e-05 run True
+175 198 A1 8 4 1 T_classical 1 8.11e-06 run True
+176 198 C_window 4 2 7 T_classical 3 1.67e-05 run True
+177 198 A1 8 4 1 T_paper 0 5.13e-06 run True
+178 198 B 8 4 3 T_classical 0 1.03e-04 run True
+179 198 B 8 4 3 T_classical 2 7.24e-05 run True
+180 198 A1 8 2 1 T_paper 2 1.07e-06 run True
+181 198 C_window 4 2 28 T_classical 2 3.05e-05 run True
+182 198 A1 8 4 1 T_classical 0 1.43e-06 run True
+183 198 B 8 4 3 T_classical 1 8.07e-05 run True
+184 198 C_window 4 2 49 T_classical 0 1.17e-04 run True
+185 198 A1 8 2 1 T_classical 2 2.74e-06 run True
+186 198 B 8 2 3 T_classical 2 4.64e-04 run True
+187 198 A2 8 2 3 T_paper 0 2.03e-06 run True
+188 198 A2 8 2 3 T_paper 1 2.03e-06 run True
+189 198 A2 8 4 3 T_paper 1 3.22e-06 run True
+190 198 A2 8 4 3 T_paper 2 2.86e-06 run True
+191 198 A2 8 4 3 T_paper 0 2.86e-06 run True
+192 198 A2 8 2 3 T_paper 2 5.36e-06 run True
+193 198 A2 8 2 3 T_classical 0 6.91e-06 run True
+194 198 A2 8 2 3 T_classical 1 4.05e-06 run True
+195 198 A2 8 4 3 T_classical 1 1.43e-06 run True
+196 198 A2 8 2 3 T_classical 2 1.29e-05 run True
+197 198 A2 8 4 3 T_classical 2 1.31e-05 run True
+198 198 A2 8 4 3 T_classical 0 1.32e-05 run True
+gpu A1f 4 2 1 T_classical 5.96e-07 None run
+gpu A2 4 2 1 T_classical 7.15e-07 None run
+gpu B 4 2 1 T_classical 6.20e-06 None run
+gpu A1 4 2 1 T_classical 4.29e-06 None run
+gpu C 4 2 1 T_classical 1.18e-05 1.3587108474535005e-13 run
+gpu A1f 4 2 1 T_paper 1.90e-07 None run
+gpu A2 4 2 1 T_paper 2.38e-07 None run
+gpu B 4 2 1 T_paper 3.93e-06 None run
+gpu A1 4 2 1 T_paper 1.19e-06 None run
+gpu A1f 4 2 3 T_classical 7.15e-07 None run
+gpu A2 4 2 3 T_classical 2.98e-06 None run
+gpu B 4 2 3 T_classical 2.26e-05 2.0539125955565396e-13 run
+gpu C 4 2 3 T_classical 5.25e-06 None run
+gpu A1f 4 2 3 T_paper 2.00e-07 None run
+gpu A2 4 2 3 T_paper 8.34e-07 None run
+gpu B 4 2 3 T_paper 3.93e-06 None run
+gpu A1f 4 4 1 T_classical 1.19e-07 None run
+gpu A2 4 4 1 T_classical 1.91e-06 None run
+gpu B 4 4 1 T_classical 8.46e-06 None run
+gpu A1 4 4 1 T_classical 9.54e-07 None run
+gpu C 4 4 1 T_classical 1.35e-05 1.0908470427690539e-13 run
+gpu A1f 4 4 1 T_paper 2.38e-07 None run
+gpu A2 4 4 1 T_paper 7.15e-07 None run
+gpu B 4 4 1 T_paper 3.81e-06 None run
+gpu A1 4 4 1 T_paper 2.86e-06 None run
+gpu A1f 4 4 3 T_classical 2.38e-07 None run
+gpu A2 4 4 3 T_classical 4.17e-06 None run
+gpu B 4 4 3 T_classical 6.53e-05 1.368682944757893e-12 run
+gpu C 4 4 3 T_classical 1.01e-05 3.7181369094696493e-13 run
+gpu A1f 4 4 3 T_paper 1.55e-07 None run
+gpu A2 4 4 3 T_paper 9.54e-07 None run
+gpu B 4 4 3 T_paper 6.08e-06 None run
+gpu A1f 8 2 1 T_classical 5.96e-07 None run
+gpu A2 8 2 1 T_classical 5.96e-07 None run
+gpu B 8 2 1 T_classical 8.82e-06 None run
+gpu A1 8 2 1 T_classical 7.63e-06 None run
+gpu C 8 2 1 T_classical 1.12e-05 5.972999872483342e-14 run
+gpu A1f 8 2 1 T_paper 4.77e-07 None run
+gpu A2 8 2 1 T_paper 1.07e-06 None run
+gpu B 8 2 1 T_paper 4.65e-06 None run
+gpu A1 8 2 1 T_paper 7.15e-07 None run
+gpu A1f 8 2 3 T_classical 2.38e-07 None run
+gpu A2 8 2 3 T_classical 2.86e-06 None run
+gpu B 8 2 3 T_classical 9.55e-05 3.8968828164342995e-13 run
+gpu C 8 2 3 T_classical 1.48e-05 4.708455847435289e-13 run
+gpu A1f 8 2 3 T_paper 1.19e-07 None run
+gpu A2 8 2 3 T_paper 1.91e-06 None run
+gpu B 8 2 3 T_paper 6.56e-06 None run
+gpu A1f 8 4 1 T_classical 5.69e-07 None run
+gpu A2 8 4 1 T_classical 3.34e-06 None run
+gpu B 8 4 1 T_classical 3.59e-05 1.454392162258955e-13 run
+gpu A1 8 4 1 T_classical 2.62e-06 None run
+gpu C 8 4 1 T_classical 3.62e-05 6.220668644305816e-13 run
+gpu A1f 8 4 1 T_paper 2.38e-07 None run
+gpu A2 8 4 1 T_paper 1.12e-07 None run
+gpu B 8 4 1 T_paper 1.01e-05 5.932198232603127e-14 run
+gpu A1 8 4 1 T_paper 4.17e-06 None run
+gpu A1f 8 4 3 T_classical 2.38e-06 None run
+gpu A2 8 4 3 T_classical 1.37e-05 7.105427357601002e-14 run
+gpu B 8 4 3 T_classical 9.49e-05 3.519406988061746e-13 run
+gpu C 8 4 3 T_classical 5.91e-05 2.6662005936373134e-13 run
+gpu A1f 8 4 3 T_paper 7.15e-07 None run
+gpu A2 8 4 3 T_paper 2.38e-06 None run
+gpu B 8 4 3 T_paper 1.44e-05 1.8471335572201042e-13 run
+gpu C_window 4 2 49 T_classical 1.17e-04 6.019297560388992e-09 run

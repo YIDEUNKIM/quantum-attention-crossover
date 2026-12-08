@@ -1,0 +1,9 @@
+/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+
+# Input caches rebuilt by src/retrain/retrain_data.py from pinned dataset revisions.
+/checkpoints/retrain/stories_*.npy
+/checkpoints/retrain/promoter.pt

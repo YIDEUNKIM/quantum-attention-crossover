@@ -1,0 +1,10 @@
+runs 36 pending 8
+promoter_uniform_t0_seed1 exit 0 {"task": "promoter", "family": "uniform", "t": 0.0, "seed": 1, "metric": "accuracy", "valid": 0.8959486384768651, "test": 0.9025902147442993, "peak_MiB": 618.30126953125, "seconds": 864.0149906408042}
+promoter_paper_product_t1_seed0 exit 0 ": "promoter", "family": "paper_product", "t": 1.0, "seed": 0, "metric": "accuracy", "valid": 0.9090104051361523, "test": 0.9092317910117335, "peak_MiB": 632.01416015625, "seconds": 868.9022882385179}
+promoter_standard_t1_seed0 exit 0 "task": "promoter", "family": "standard", "t": 1.0, "seed": 0, "metric": "accuracy", "valid": 0.8797874695594421, "test": 0.8968341819791897, "peak_MiB": 633.21142578125, "seconds": 868.9411456855014}
+promoter_standard_t1_seed2 exit 0 "task": "promoter", "family": "standard", "t": 1.0, "seed": 2, "metric": "accuracy", "valid": 0.8773522249280495, "test": 0.8904139915873367, "peak_MiB": 633.21142578125, "seconds": 868.9230440622196}
+promoter_uniform_t0_seed0 exit 0 {"task": "promoter", "family": "uniform", "t": 0.0, "seed": 0, "metric": "accuracy", "valid": 0.9056896170024352, "test": 0.9092317910117335, "peak_MiB": 618.30126953125, "seconds": 872.9589562406763}
+promoter_uniform_t0_seed2 exit 0 {"task": "promoter", "family": "uniform", "t": 0.0, "seed": 2, "metric": "accuracy", "valid": 0.8939561655966349, "test": 0.9023688288687182, "peak_MiB": 618.30126953125, "seconds": 874.9093968858942}
+promoter_paper_product_t1_seed1 exit 0 ": "promoter", "family": "paper_product", "t": 1.0, "seed": 1, "metric": "accuracy", "valid": 0.8926278503431481, "test": 0.8974983396059332, "peak_MiB": 632.01416015625, "seconds": 879.2906063832343}
+promoter_standard_t1_seed1 exit 0 {"task": "promoter", "family": "standard", "t": 1.0, "seed": 1, "metric": "accuracy", "valid": 0.88133717068851, "test": 0.8921850785919858, "peak_MiB": 633.21142578125, "seconds": 879.4432262182236}
+failed 0

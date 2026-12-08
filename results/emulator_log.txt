@@ -1,0 +1,56 @@
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 22919.69it/s]
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (8749 > 1024). Running this sequence through the model will result in indexing errors
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 20941.81it/s]
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (8161 > 1024). Running this sequence through the model will result in indexing errors
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 19180.48it/s]
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (8430 > 1024). Running this sequence through the model will result in indexing errors
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 19939.52it/s]
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (11445 > 1024). Running this sequence through the model will result in indexing errors
+captured 16 s
+20 936 16 s
+40 936 16 s
+60 936 16 s
+80 936 16 s
+100 936 17 s
+120 936 18 s
+140 936 20 s
+160 936 23 s
+180 936 29 s
+200 936 48 s
+220 936 88 s
+240 936 132 s
+260 936 224 s
+280 936 277 s
+300 936 533 s
+320 936 980 s
+340 936 1118 s
+360 936 1170 s
+380 936 1274 s
+400 936 1344 s
+420 936 1388 s
+440 936 1421 s
+460 936 1485 s
+480 936 1547 s
+500 936 1579 s
+520 936 1596 s
+540 936 1628 s
+560 936 1697 s
+580 936 1746 s
+600 936 1763 s
+620 936 1790 s
+640 936 1856 s
+660 936 1891 s
+680 936 1913 s
+700 936 1958 s
+720 936 1992 s
+740 936 2036 s
+760 936 2066 s
+780 936 2124 s
+800 936 2154 s
+820 936 2169 s
+840 936 2201 s
+860 936 2229 s
+880 936 2283 s
+900 936 2329 s
+920 936 2376 s
+936 936 2659 s

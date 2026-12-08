@@ -1,0 +1,21 @@
+N                            64    256      1024
+B_row                       4.927 6.353    13.67
+t_frobenius                 599.5  2400 1.16e+04
+t_row                       12.44 12.62    24.95
+degree_no_window               10    10       14
+log10_amp_soft_no_window    3.128 3.188    3.363
+amp_soft_ideal_window       6.504 12.01    19.84
+amp_out_frobenius           13.95 24.61    49.01
+amp_out_spectral            8.901 15.65    28.04
+amp_out_max_row             2.325 2.068    2.266
+log10_query_order_no_window 4.832 4.855    5.183
+log10_nd                    3.612 4.214    4.816
+N                                64    256   1024
+t_row                       min 7.032  6.28 6.281
+                            max 48.14 66.07 56.07
+degree_no_window            min     7     6     6
+                            max    31    43    27
+log10_query_order_no_window min 3.543 3.504 2.781
+                            max 10.53 13.72 8.144
+amp_out_max_row             min 1.088  1.09 1.598
+                            max 5.188 4.769 6.517

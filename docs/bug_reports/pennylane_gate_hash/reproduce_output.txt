@@ -1,0 +1,27 @@
+--- PYTHONHASHSEED=0
+same tape hash: True qml.equal of the two gates: False
+4. one batch with cache=True: 0.5001742843769365
+   a shared cache dict: 0.5001742843769365
+1. two different adjoints, one qubit, complex128: 1.2884353744753823
+2. same op.hash for U and U^T: True matrix difference: 7.5640673074429285
+   U then U^T, five qubits, complex128: 0.588863450706017
+3. two rotations with different hashes, one qubit, complex64: 0.26661382004693107
+   the same two rotations, complex128: 1.3877787807814457e-17
+--- PYTHONHASHSEED=1
+same tape hash: True qml.equal of the two gates: False
+4. one batch with cache=True: 0.5001742843769365
+   a shared cache dict: 0.5001742843769365
+1. two different adjoints, one qubit, complex128: 1.2884353744753823
+2. same op.hash for U and U^T: True matrix difference: 7.5640673074429285
+   U then U^T, five qubits, complex128: 0.588863450706017
+3. two rotations with different hashes, one qubit, complex64: 1.9818768161063969
+   the same two rotations, complex128: 0.0
+--- PYTHONHASHSEED=random
+same tape hash: True qml.equal of the two gates: False
+4. one batch with cache=True: 0.5001742843769365
+   a shared cache dict: 0.5001742843769365
+1. two different adjoints, one qubit, complex128: 1.2884353744753823
+2. same op.hash for U and U^T: True matrix difference: 7.5640673074429285
+   U then U^T, five qubits, complex128: 0.588863450706017
+3. two rotations with different hashes, one qubit, complex64: 1.22971131519238
+   the same two rotations, complex128: 5.551115123125783e-17

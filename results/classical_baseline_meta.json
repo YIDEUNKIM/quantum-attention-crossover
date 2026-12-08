@@ -1,0 +1,97 @@
+{
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "gpu": "NVIDIA GeForce RTX 5080",
+  "driver": "595.84",
+  "power_limit_W": "360.00",
+  "max_clock_MHz": "3090",
+  "cpu_count": 32,
+  "idle_synchronize_s": 9.744707494974136e-05,
+  "automatic_backend": {
+    "S1_full bfloat16 d=64": "FLASH_ATTENTION",
+    "S1_full bfloat16 d=128": "FLASH_ATTENTION",
+    "S1_full float32 d=64": "EFFICIENT_ATTENTION",
+    "S1_full float32 d=128": "EFFICIENT_ATTENTION",
+    "S1_causal bfloat16 d=64": "FLASH_ATTENTION",
+    "S1_causal bfloat16 d=128": "FLASH_ATTENTION",
+    "S1_causal float32 d=64": "EFFICIENT_ATTENTION",
+    "S1_causal float32 d=128": "EFFICIENT_ATTENTION",
+    "S2 bfloat16 d=64": "FLASH_ATTENTION",
+    "S2 bfloat16 d=128": "FLASH_ATTENTION",
+    "S2 float32 d=64": "EFFICIENT_ATTENTION",
+    "S2 float32 d=128": "EFFICIENT_ATTENTION"
+  },
+  "seed": 20261104,
+  "classical_baseline": {
+    "N_log2": [
+      7,
+      17
+    ],
+    "d": [
+      64,
+      128
+    ],
+    "extra_d": [
+      8,
+      16
+    ],
+    "dtypes": [
+      "bfloat16",
+      "float32"
+    ],
+    "backends": [
+      "FLASH_ATTENTION",
+      "CUDNN_ATTENTION",
+      "EFFICIENT_ATTENTION",
+      "MATH"
+    ],
+    "scenarios": [
+      "S1_full",
+      "S1_causal",
+      "S2"
+    ],
+    "passes": 2,
+    "warmup_s": 0.3,
+    "min_warmup_calls": 3,
+    "batch_s": 0.01,
+    "repeats": 21,
+    "min_repeats": 5,
+    "max_condition_s": 30,
+    "extension": {
+      "S1_log2": [
+        18,
+        19
+      ],
+      "S2_log2": [
+        18,
+        26
+      ]
+    },
+    "plot_extrapolate_log2": 30,
+    "accuracy_log2": {
+      "S1": [
+        8,
+        11,
+        14,
+        17,
+        19
+      ],
+      "S2": [
+        8,
+        11,
+        14,
+        17,
+        20,
+        22
+      ]
+    },
+    "accuracy_rows": 16,
+    "baseline": "fastest backend at N_max",
+    "extrapolation": "measured up to N_max, a_anchor_s beyond it, not a_s",
+    "dtype_by_epsilon": {
+      "1e-1": "bfloat16",
+      "1e-2": "bfloat16",
+      "1e-3": "float32"
+    }
+  }
+}

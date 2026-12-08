@@ -1,0 +1,14 @@
+rows 85632 scheme QECScheme(error_rate_scaler=0.0569334, error_rate_threshold=0.0101029)
+hardware                     status                 
+superconducting_current      no_factory_in_grid_fits    74864
+                             ok                         10768
+superconducting_optimistic   no_factory_in_grid_fits    56219
+                             ok                         29413
+superconducting_willow       no_factory_in_grid_fits    83554
+                             ok                          2078
+trapped_ion_helios           no_factory_in_grid_fits    73167
+                             ok                         12465
+trapped_ion_plan             no_factory_in_grid_fits    74864
+                             ok                         10768
+trapped_ion_plan_optimistic  no_factory_in_grid_fits    56219
+                             ok                         29413
